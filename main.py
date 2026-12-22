@@ -7,7 +7,10 @@ a specific grudge, and the punchline in the back half of the line.
 
 import os
 
-ENTRY = "I jammed on page one because you only visit me with deadlines."
+ENTRY = (
+    "300 tax forms, your vows, and one resignation later, you zipped "
+    "your jacket and said 'quick print'; I jammed it: exits are my department."
+)
 
 
 def main() -> None:
